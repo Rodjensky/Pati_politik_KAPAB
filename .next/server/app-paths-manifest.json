@@ -1,6 +1,4 @@
 {
-  "/a-propos/page": "app/a-propos/page.js",
-  "/actualites/page": "app/actualites/page.js",
   "/page": "app/page.js",
-  "/vision/page": "app/vision/page.js"
+  "/actualites/page": "app/actualites/page.js"
 }

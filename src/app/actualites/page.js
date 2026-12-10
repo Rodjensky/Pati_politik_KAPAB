@@ -4,40 +4,40 @@ export const metadata = { title: "Actualités | KAPAB" };
 
 const publications = [
   {
-    category: "Vie du parti",
-    title: "Le dialogue au cœur de l’action collective",
+    category: "Prise de parole",
+    title: "Une parole engagée pour l’avenir d’Haïti",
     excerpt:
-      "KAPAB défend une démarche de concertation et de participation citoyenne pour construire des orientations au service de toutes les communautés.",
-    image: "/images/kapab-leader.png",
-    imageAlt: "Portrait officiel du représentant de KAPAB",
-    position: "object-[center_28%]",
+      "La vision de KAPAB place le dialogue public, la responsabilité et l’intérêt collectif au cœur du débat national.",
+    image: "/images/actualites-prise-de-parole.png",
+    imageAlt: "Représentant de KAPAB prenant la parole devant le drapeau haïtien",
+    position: "object-center",
   },
   {
-    category: "Nos priorités",
-    title: "Des priorités tournées vers l’avenir",
+    category: "Mobilisation citoyenne",
+    title: "L’engagement citoyen au cœur du changement",
     excerpt:
-      "Développement durable, justice sociale et accès aux services essentiels sont au centre de la vision portée par le mouvement.",
-    image: "/images/vision-workers.png",
-    imageAlt: "Travailleurs agricoles œuvrant ensemble en Haïti",
-    position: "object-[center_58%]",
+      "La participation de la population est essentielle pour faire entendre les besoins des communautés et contribuer à la vie publique.",
+    image: "/images/actualites-mobilisation.png",
+    imageAlt: "Citoyennes et citoyens réunis avec des drapeaux haïtiens",
+    position: "object-center",
   },
   {
-    category: "Communiqués",
-    title: "Les nouvelles et annonces de KAPAB",
+    category: "Concertation nationale",
+    title: "Construire des solutions avec les communautés",
     excerpt:
-      "Retrouvez dans cet espace les communiqués officiels, les prises de parole et les annonces du parti.",
-    image: "/images/haiti-flag-drapeau.png",
-    imageAlt: "Drapeau haïtien",
+      "Les échanges avec les communautés aident à mieux comprendre les réalités locales et à réfléchir à des réponses adaptées aux territoires.",
+    image: "/images/actualites-concertation.png",
+    imageAlt: "Groupe de personnes réunies autour d’une carte pour planifier des actions locales",
     position: "object-center",
   },
 ];
 
 export default function ActualitesPage() {
   return (
-    <section className="bg-viktwa-surface pb-20 pt-28 sm:pb-24 sm:pt-32">
+    <section className="bg-viktwa-surface pb-20 pt-20 sm:pb-24 sm:pt-24">
       <div className="w-full px-5 sm:px-8 lg:px-12 2xl:px-16">
         <header className="mb-10 max-w-3xl sm:mb-14">
-          <h1 className="mt-3 text-4xl font-bold tracking-tight text-viktwa-dark sm:text-5xl lg:text-6xl">
+          <h1 className="mt-0 text-4xl font-bold tracking-tight text-viktwa-dark sm:text-5xl lg:text-6xl">
             Actualités
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-viktwa-muted sm:text-lg">
