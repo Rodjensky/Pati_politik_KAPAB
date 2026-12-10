@@ -12,14 +12,15 @@ const sceneStyle = {
 export default function FlagHeroBanner() {
   return (
     <section id="hero" className="relative w-full overflow-hidden bg-white">
-      {/* Mobile and tablet: keep the title on the flag's clear white area. */}
-      <div className="relative aspect-[1.8/1] min-h-[320px] max-h-[480px] w-full overflow-hidden bg-white lg:hidden">
+      {/* Mobile and tablet: a contained flag image above unboxed, right-aligned text. */}
+      <div className="relative h-[100svh] min-h-[600px] w-full overflow-hidden bg-white lg:hidden">
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-[55%] bg-no-repeat bg-left-bottom opacity-60"
+          className="absolute inset-0 bg-no-repeat opacity-50"
           style={{
             backgroundImage: "url('/images/kapab-background.png')",
-            backgroundSize: "auto 160%",
+            backgroundSize: "cover",
+            backgroundPosition: "25% center",
           }}
         />
         <Image
@@ -27,21 +28,25 @@ export default function FlagHeroBanner() {
           alt="Drapeau haïtien en tissu"
           fill
           sizes="100vw"
-          className="object-contain object-right-bottom scale-[1.06] origin-bottom-left mix-blend-multiply"
+          className="!inset-x-0 !top-0 !bottom-auto !h-[54svh] object-cover object-center mix-blend-multiply"
+          style={{
+            maskImage: "linear-gradient(to bottom, #000 0%, #000 90%, transparent 100%)",
+            WebkitMaskImage: "linear-gradient(to bottom, #000 0%, #000 90%, transparent 100%)",
+          }}
           priority
           unoptimized
         />
-        <div className="absolute inset-y-0 left-0 z-10 flex w-[58%] items-end px-5 pb-10 sm:px-8 sm:pb-12">
+        <div className="absolute inset-x-0 top-[54svh] bottom-0 z-10 flex items-start justify-start px-5 pt-6 sm:px-10 sm:pt-8">
           <motion.div
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="max-w-sm"
+            className="max-w-[90%] text-left"
           >
-            <h1 className="text-4xl font-black uppercase leading-none tracking-tight text-viktwa-navy sm:text-5xl">
+            <h1 className="text-[3.5rem] font-black uppercase leading-none tracking-tight text-viktwa-navy sm:text-6xl">
               KAPAB
             </h1>
-            <p className="mt-3 text-base font-bold leading-snug tracking-wide text-viktwa-navy sm:text-xl">
+            <p className="mt-3 text-2xl font-bold leading-snug tracking-wide text-viktwa-navy sm:text-2xl">
               Konbit ak Aksyon pou Ayiti Bèl
             </p>
           </motion.div>

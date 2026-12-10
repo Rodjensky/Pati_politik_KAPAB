@@ -62,7 +62,7 @@ export default function Navbar({ onOpenJoinModal, hideJoinAction = false }) {
             {!hideJoinAction && (
               <button
                 onClick={onOpenJoinModal}
-                className="inline-flex items-center gap-2 px-4 py-1.5 sm:px-5 sm:py-2 rounded-none text-xs font-semibold uppercase tracking-wider text-white bg-viktwa-navy hover:bg-viktwa-royal transition-all duration-200 shadow-subtle focus:outline-none"
+                className="hidden lg:inline-flex items-center gap-2 px-4 py-1.5 sm:px-5 sm:py-2 rounded-none text-xs font-semibold uppercase tracking-wider text-white bg-viktwa-navy hover:bg-viktwa-royal transition-all duration-200 shadow-subtle focus:outline-none"
               >
                 <span>Rejoindre</span>
                 <ArrowRight className="w-3.5 h-3.5" />
@@ -106,14 +106,13 @@ export default function Navbar({ onOpenJoinModal, hideJoinAction = false }) {
                   key={link.label}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`px-3 py-2 text-sm rounded-sm transition-colors flex items-center justify-between ${
+                  className={`px-3 py-2 text-sm rounded-sm transition-colors flex items-center ${
                     isActive
                       ? "text-viktwa-navy font-bold bg-viktwa-gray/60"
                       : "text-viktwa-dark/80 hover:text-viktwa-navy hover:bg-viktwa-gray/40 font-medium"
                   }`}
                 >
                   <span>{link.label}</span>
-                  <span className="text-xs text-viktwa-muted font-mono">→</span>
                 </Link>
               );
             })}
@@ -125,7 +124,7 @@ export default function Navbar({ onOpenJoinModal, hideJoinAction = false }) {
                 setMobileMenuOpen(false);
                 if (onOpenJoinModal) onOpenJoinModal();
               }}
-              className="w-full flex items-center justify-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-viktwa-navy text-white hover:bg-viktwa-royal transition-colors"
+              className="w-full flex items-center justify-center gap-2 px-5 py-2.5 rounded-none text-xs font-semibold uppercase tracking-wider bg-viktwa-navy text-white hover:bg-viktwa-royal transition-colors"
             >
               <span>Rejoindre le mouvement</span>
               <ArrowRight className="w-4 h-4" />
