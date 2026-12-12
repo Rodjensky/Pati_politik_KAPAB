@@ -104,7 +104,7 @@ export default function MembershipSection({ isModalOpen, setIsModalOpen, onOpenS
                   </h3>
                   <p className="text-xs text-viktwa-muted mt-1">
                     Vos données sont confidentielles et utilisées exclusivement pour la
-                    coordination républicaine de VIKTWA.
+                    coordination du mouvement KAPAB.
                   </p>
                 </div>
 
@@ -220,7 +220,7 @@ export default function MembershipSection({ isModalOpen, setIsModalOpen, onOpenS
                           onClick={onOpenSermentModal}
                           className="text-viktwa-navy font-semibold underline underline-offset-2"
                         >
-                          Serment Patriotique du Groupement Politique VIKTWA
+                          Serment Patriotique de KAPAB
                         </button>
                         .
                       </span>
@@ -236,7 +236,7 @@ export default function MembershipSection({ isModalOpen, setIsModalOpen, onOpenS
                       Annuler
                     </button>
                     <button
-                      type="submit"
+                      type="button"
                       className="px-6 py-2.5 bg-viktwa-navy text-white text-xs font-semibold uppercase tracking-wider hover:bg-viktwa-royal transition-colors"
                     >
                       Soumettre mon adhésion

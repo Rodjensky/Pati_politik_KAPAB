@@ -89,11 +89,7 @@ export default function Navbar({ onOpenJoinModal, hideJoinAction = false }) {
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden max-h-[calc(100svh-4rem)] overflow-y-auto overscroll-contain bg-white border-t border-viktwa-border px-4 pt-3 pb-6 space-y-4 shadow-dropdown animate-fadeIn">
-          <p className="text-xs uppercase tracking-widest text-viktwa-muted font-medium border-b border-viktwa-border/50 pb-2">
-            Navigation institutionnelle
-          </p>
-
+        <div className="lg:hidden max-h-[calc(100svh-4rem)] overflow-y-auto overscroll-contain bg-white px-4 pt-3 pb-6 space-y-4 shadow-dropdown animate-fadeIn">
           <nav className="flex flex-col space-y-1">
             {navigationLinks.map((link) => {
               const isActive =
@@ -118,7 +114,7 @@ export default function Navbar({ onOpenJoinModal, hideJoinAction = false }) {
             })}
           </nav>
 
-          {!hideJoinAction && <div className="pt-2 border-t border-viktwa-border/50">
+          {!hideJoinAction && <div className="pt-2">
             <button
               onClick={() => {
                 setMobileMenuOpen(false);
